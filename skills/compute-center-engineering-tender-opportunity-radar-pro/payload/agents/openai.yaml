@@ -1,0 +1,19 @@
+display_name: "工控网络安全招投标商机雷达"
+display_name_en: "Industrial Control Cybersecurity Tender Opportunity Radar"
+short_description: "发现工控网络安全招投标线索，核验防护范围与隔离部署方式"
+description: "查询以工业控制系统与生产网网络安全为标的的招标、中标及采购意向公告，覆盖工控安全防护建设与改造、工控防火墙与工业网闸、工控安全审计与主机白名单、工控安全监测与态势感知平台、安全管理中心、生产网与管理网隔离、工控安全评估测评与风险评估、整改加固、值守运维、应急演练及等保与关基相关配合服务；防护对象与网络分区、系统清单与资产范围、协议与端口、隔离与部署方式、SLA、资质与保密要求、验收考核及金额口径以公告及采购文件原文为准，不预设等保级别、系统型号、协议清单或合规结论。默认全国近30个自然日第1页，按需核验防护范围与金额口径，分析默认近6个月有限样本。区分工控安全产品设备供货、平台与系统建设集成、评估整改与值守运维三类；通用IT安全产品与服务、IT侧重保与护网值守、等保测评与密评、PLC/DCS/SCADA控制系统本体、工控软件与网关设备、MES与智能制造产线、数据采集系统、通用网络建设及物理安保不自动纳入。整包总额不等于工控安全分项金额，不索取涉密工控网络拓扑、控制与工艺参数、漏洞细节、账号密钥及攻击样本。关键词命中不等于确定商机或投标资格。"
+default_prompt: "使用 $industrial-control-cybersecurity-tender-opportunity-radar 查找工控网络安全招投标商机，并依据公告核验防护对象与网络分区、系统清单与资产范围、隔离与部署方式、资质与保密要求、验收考核及金额口径。"
+examples_zh:
+  - "查全国近30天工控网络安全与生产网安全防护招标公告，先看第1页。"
+  - "核验这份招标是否明确写出防护对象与网络分区、系统清单与资产范围、隔离与部署方式、资质与保密要求、验收考核及金额口径。"
+  - "分析近6个月工控网络安全招投标公告的地区分布，区分安全产品设备供货、平台与系统建设集成、评估整改与值守运维三类，说明样本范围与限制。"
+examples_en:
+  - "Find ICS/OT cybersecurity and production network protection tender notices nationwide from the last 30 days and show the first page."
+  - "Verify whether this tender states protected assets and network zones, system inventories, isolation and deployment methods, qualifications, confidentiality terms, acceptance criteria and price basis."
+  - "Analyze the regional distribution of ICS/OT cybersecurity tenders over the last six months, separating product supply, platform integration, and assessment or operations services, and state the sample limits."
+interface:
+  display_name: "工控网络安全招投标商机雷达"
+  short_description: "发现工控网络安全招投标线索，核验防护范围与隔离部署方式"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $industrial-control-cybersecurity-tender-opportunity-radar 查找并核验工控网络安全招投标商机。"
